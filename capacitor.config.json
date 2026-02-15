@@ -1,0 +1,8 @@
+{
+  "appId": "com.fanjian.converter",
+  "appName": "繁简转换器",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

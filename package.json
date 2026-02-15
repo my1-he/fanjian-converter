@@ -1,0 +1,25 @@
+{
+  "name": "fanjian-converter",
+  "version": "1.0.0",
+  "description": "繁简转换器 - 简体中文与繁体中文双向转换",
+  "scripts": {
+    "build": "npx cap copy android",
+    "sync": "npx cap sync android",
+    "open:android": "npx cap open android"
+  },
+  "keywords": [
+    "繁简转换",
+    "中文转换",
+    "opencc"
+  ],
+  "author": "",
+  "license": "MIT",
+  "capacitor": {
+    "dist": "www"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.1.0",
+    "@capacitor/cli": "^8.1.0",
+    "@capacitor/core": "^8.1.0"
+  }
+}

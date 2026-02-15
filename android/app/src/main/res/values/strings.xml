@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">繁简转换器</string>
+    <string name="title_activity_main">繁简转换器</string>
+    <string name="package_name">com.fanjian.converter</string>
+    <string name="custom_url_scheme">com.fanjian.converter</string>
+</resources>

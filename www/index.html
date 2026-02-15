@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>繁简转换器</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>繁简转换器</h1>
+      <p class="subtitle">简体中文 ↔ 繁体中文 一键转换</p>
+    </header>
+
+    <div class="controls">
+      <label class="radio-group">
+        <input type="radio" name="direction" value="s2t" checked>
+        <span>简体 → 繁体</span>
+      </label>
+      <label class="radio-group">
+        <input type="radio" name="direction" value="t2s">
+        <span>繁体 → 简体</span>
+      </label>
+    </div>
+
+    <div class="textarea-group">
+      <div class="box">
+        <label id="input-label">输入简体中文</label>
+        <textarea id="input" rows="8" placeholder="在此输入要转换的文字..."></textarea>
+        <div class="actions">
+          <button id="clear-btn" class="btn btn-secondary">清空</button>
+        </div>
+      </div>
+      <div class="arrow">⇄</div>
+      <div class="box">
+        <label id="output-label">转换结果（繁体）</label>
+        <textarea id="output" rows="8" readonly placeholder="转换结果将显示在此..."></textarea>
+        <div class="actions">
+          <button id="copy-btn" class="btn btn-primary">复制结果</button>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>使用 <a href="https://github.com/nk2028/opencc-js" target="_blank">opencc-js</a> 驱动</p>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/opencc-js@1.0.5/dist/umd/full.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
